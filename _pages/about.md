@@ -37,3 +37,8 @@ At a Glance
 * **Computer vision:** MATLAB, OpenCV, Caffe
 
 **Languages:** English (IELTS 8.0), Hungarian (beginner)
+
+Contact
+======
+
+**Email:** [yuanhuayang5@gmail.com](mailto:yuanhuayang5@gmail.com)
