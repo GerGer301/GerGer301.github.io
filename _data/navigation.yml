@@ -1,5 +1,7 @@
-# Header menu links. The portfolio is a single page, so the template's sample
-# sections (Publications, Talks, Teaching, Portfolio, Blog Posts, CV, Guide)
-# are removed from the menu. Add links here later if you create more pages.
+# Header menu links. The template's sample sections (Publications, Talks,
+# Teaching, Portfolio, Blog Posts, Guide) are removed from the menu.
+# Add links here later if you create more pages.
 
-main: []
+main:
+  - title: "CV"
+    url: /cv/
